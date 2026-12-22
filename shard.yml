@@ -1,0 +1,10 @@
+name: ara3887
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Meeting Practice Trainer — hands-on accessible meetings trainer with progressive exercises and immediate feedback (ARA 3887, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3887:
+    main: src/main.cr
